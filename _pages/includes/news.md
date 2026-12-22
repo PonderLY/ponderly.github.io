@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12.17*: 🎉 One paper is accepted by ICLR 2027
 - *2026.08.11*: 🎉 One paper is accepted by CIKM 2026
 - *2026.01.13*: 🎉 One paper is accepted by WWW 2026
 - *2026.01.11*: 🎉 One paper is accepted by Neural Networks

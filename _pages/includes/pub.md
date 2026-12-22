@@ -65,7 +65,7 @@ Jinglin Liu, Chengxi Li, **Yi Ren**, Feiyang Chen, Zhou Zhao
 [**Project**](https://portaspeech.github.io/) \| [![](https://img.shields.io/github/stars/NATSpeech/NATSpeech?style=social&label=Code+Stars)](https://github.com/NATSpeech/NATSpeech) \| [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Demo)](https://huggingface.co/spaces/NATSpeech/PortaSpeech)
 </div>
 </div> -->
-- `ICLR 2027` [When Context Shapes the Task: Red-Teaming Proactive Agents at Task Formulation](). Yuanhao Ding, **Yang Liu**, Yuming Gao, Qing He and Xiang Ao. 
+- `ICLR 2027` [When Context Shapes the Task: Red-Teaming Proactive Agents at Task Formulation](pub/ProAtk_ICLR2027.pdf). Yuanhao Ding, **Yang Liu**, Yuming Gao, Qing He and Xiang Ao. 
 - `CIKM 2026` [GrAP³: A Data-free Model Extraction Attack Framework under Graph Pre-training and Prompt Learning Paradigm](pub/GrAP_CIKM2026.pdf), Lingxiang Tian, **Yang Liu**, Xingtong Yu, Zhuoer Xu and Xiang Ao.
 - `WWW 2026` [A2GBD: Attack-Agnostic Graph Backdoor Defense](pub/A2GBD_WWW2026.pdf), Chenxu Du, **Yang Liu**, Xingtong Yu, Zhuoer Xu, Yang Liu, Tianrui Li.
 - `WWW 2026` [Robust Graph Learning on the Web: Challenges, Methods, and Applications](pub/Tu_WWW2026.pdf), Xiang Ao, **Yang Liu**, Guansong Pang, Yuanhao Ding, Hezhe Qiao, Dawei Cheng, and Qing He.

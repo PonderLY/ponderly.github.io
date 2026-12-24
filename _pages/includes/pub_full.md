@@ -1,7 +1,13 @@
 
 # 💻 Full List of Publications
 
+## 🐑 2027
+
+- Yuanhao Ding, **Yang Liu**, Yuming Gao, Qing He and Xiang Ao. When Context Shapes the Task: Red-Teaming Proactive Agents at Task Formulation.
+
 ## 🐎 2026
+
+- Lingxiang Tian, **Yang Liu**, Xingtong Yu, Zhuoer Xu and Xiang Ao. GrAP³: A Data-free Model Extraction Attack Framework under Graph Pre-training and Prompt Learning Paradigm. CIKM '26: Proceedings of the 35th ACM International Conference on Information and Knowledge Management, Pages 4660 - 4671.[https://doi.org/10.1145/3799682.3840869](https://doi.org/10.1145/3799682.3840869)
 
 - Yiran Qiao, Jing Chen, Jiaqi Xu, **Yang Liu**, Qiwei Zhong and Xiang Ao. Outsmarting the Chameleon: Counterfactual Decoupling for Tactical OOD Shifts in Live Streaming Risk Assessment. KDD '26: Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2, Pages 4034 - 4045. [https://doi.org/10.1145/3770855.3818084](https://doi.org/10.1145/3770855.3818084)
 
